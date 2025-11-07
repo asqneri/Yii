@@ -1,0 +1,2632 @@
+2025-10-21 12:24:29 [::1][-][67b244c43f99525775cb7c54a4a0a172][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "contact". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('contact', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-21 12:24:29 [::1][-][67b244c43f99525775cb7c54a4a0a172][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '67b244c43f99525775cb7c54a4a0a172'
+    '_csrf' => 'c58b9f0900888f3bea54455b14397ee541833b8bb460d5770306bfb4fee651a1a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"UzmLpuMQlD2RRBaacKUQxRpIIkDbV5yV\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'puvzmxh'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '62565'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/contact'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/contact'
+    'PHP_SELF' => '/index.php/contact'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost:8080/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=67b244c43f99525775cb7c54a4a0a172; _csrf=c58b9f0900888f3bea54455b14397ee541833b8bb460d5770306bfb4fee651a1a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22UzmLpuMQlD2RRBaacKUQxRpIIkDbV5yV%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761049469.6859
+    'REQUEST_TIME' => 1761049469
+]
+2025-10-30 15:09:06 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "users". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('users', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:09:05 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '50538'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/users'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/users'
+    'PHP_SELF' => '/index.php/users'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761836945.9594
+    'REQUEST_TIME' => 1761836945
+]
+2025-10-30 15:15:57 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:15:57 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '52388'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837357.0446
+    'REQUEST_TIME' => 1761837357
+]
+2025-10-30 15:15:59 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:15:59 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '61546'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837359.0518
+    'REQUEST_TIME' => 1761837359
+]
+2025-10-30 15:17:02 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:17:02 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '51151'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837422.1948
+    'REQUEST_TIME' => 1761837422
+]
+2025-10-30 15:19:40 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:19:40 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '52460'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837580.5291
+    'REQUEST_TIME' => 1761837580
+]
+2025-10-30 15:19:41 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:19:41 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '53606'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837581.4631
+    'REQUEST_TIME' => 1761837581
+]
+2025-10-30 15:19:42 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:19:41 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '63382'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837581.9847
+    'REQUEST_TIME' => 1761837581
+]
+2025-10-30 15:19:42 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:19:42 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '61248'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837582.3454
+    'REQUEST_TIME' => 1761837582
+]
+2025-10-30 15:22:44 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:22:44 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '65090'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837764.6921
+    'REQUEST_TIME' => 1761837764
+]
+2025-10-30 15:22:51 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:22:51 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '49714'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback/index'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback/index'
+    'PHP_SELF' => '/index.php/feedback/index'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837771.8572
+    'REQUEST_TIME' => 1761837771
+]
+2025-10-30 15:26:10 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:26:10 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '49312'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback/index'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback/index'
+    'PHP_SELF' => '/index.php/feedback/index'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761837970.7666
+    'REQUEST_TIME' => 1761837970
+]
+2025-10-30 15:27:08 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:27:08 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '49672'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback/index'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback/index'
+    'PHP_SELF' => '/index.php/feedback/index'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838028.3017
+    'REQUEST_TIME' => 1761838028
+]
+2025-10-30 15:27:09 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:27:09 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '57557'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838029.0842
+    'REQUEST_TIME' => 1761838029
+]
+2025-10-30 15:27:13 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\base\UnknownClassException] yii\base\UnknownClassException: Unable to find 'app\controllers\FormController' in file: C:\Users\wirvo\basic\basic/controllers/FormController.php. Namespace missing? in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\BaseYii.php:299
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('app\\controllers...')
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(664): class_exists('app\\controllers...')
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(623): yii\base\Module->createControllerByID('form')
+#3 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(549): yii\base\Module->createController('')
+#4 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('form', Array)
+#5 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#7 {main}
+2025-10-30 15:27:12 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '63919'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/form'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/form'
+    'PHP_SELF' => '/index.php/form'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838032.9554
+    'REQUEST_TIME' => 1761838032
+]
+2025-10-30 15:27:20 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:27:20 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '59654'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838040.8282
+    'REQUEST_TIME' => 1761838040
+]
+2025-10-30 15:29:54 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:29:54 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '60463'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838194.7775
+    'REQUEST_TIME' => 1761838194
+]
+2025-10-30 15:30:12 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:12 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '63704'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838212.448
+    'REQUEST_TIME' => 1761838212
+]
+2025-10-30 15:30:12 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:12 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '51506'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838212.934
+    'REQUEST_TIME' => 1761838212
+]
+2025-10-30 15:30:13 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:13 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '61728'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838213.245
+    'REQUEST_TIME' => 1761838213
+]
+2025-10-30 15:30:13 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:13 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '55190'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838213.5291
+    'REQUEST_TIME' => 1761838213
+]
+2025-10-30 15:30:13 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:13 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '49883'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838213.8698
+    'REQUEST_TIME' => 1761838213
+]
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '65474'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838214.0568
+    'REQUEST_TIME' => 1761838214
+]
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '62071'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838214.2739
+    'REQUEST_TIME' => 1761838214
+]
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '62804'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838214.5187
+    'REQUEST_TIME' => 1761838214
+]
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:14 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '52157'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838214.9124
+    'REQUEST_TIME' => 1761838214
+]
+2025-10-30 15:30:15 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:15 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '56869'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838215.2368
+    'REQUEST_TIME' => 1761838215
+]
+2025-10-30 15:30:15 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:15 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '63997'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838215.5171
+    'REQUEST_TIME' => 1761838215
+]
+2025-10-30 15:30:15 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:15 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '59597'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838215.7658
+    'REQUEST_TIME' => 1761838215
+]
+2025-10-30 15:30:16 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:16 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '63286'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838216.1657
+    'REQUEST_TIME' => 1761838216
+]
+2025-10-30 15:30:16 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:16 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '54062'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838216.5864
+    'REQUEST_TIME' => 1761838216
+]
+2025-10-30 15:30:16 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:16 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '63867'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838216.9243
+    'REQUEST_TIME' => 1761838216
+]
+2025-10-30 15:30:17 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:17 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '63966'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838217.1917
+    'REQUEST_TIME' => 1761838217
+]
+2025-10-30 15:30:28 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "feedback/index". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-30 15:30:28 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '61318'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838228.9184
+    'REQUEST_TIME' => 1761838228
+]
+2025-10-30 15:32:25 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\di\NotInstantiableException] ReflectionException: Class "message" does not exist in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php:513
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(513): ReflectionClass->__construct('message')
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(391): yii\di\Container->getDependencies('message')
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(176): yii\di\Container->build('message', Array, Array)
+#3 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\BaseYii.php(374): yii\di\Container->get('message', Array, Array)
+#4 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\validators\Validator.php(230): yii\BaseYii::createObject(Array)
+#5 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(490): yii\validators\Validator::createValidator('message', Object(app\models\FeedbackForm), Array, Array)
+#6 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(442): yii\base\Model->createValidators()
+#7 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(203): yii\base\Model->getValidators()
+#8 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(854): yii\base\Model->scenarios()
+#9 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(456): yii\base\Model->activeAttributes()
+#10 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(516): yii\base\Model->getActiveValidators('name')
+#11 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(934): yii\base\Model->isAttributeRequired('name')
+#12 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(407): yii\widgets\ActiveField->addAriaAttributes(Array)
+#13 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(209): yii\widgets\ActiveField->textInput()
+#14 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(176): yii\widgets\ActiveField->render()
+#15 C:\Users\wirvo\basic\basic\views\feedback\index.php(7): yii\widgets\ActiveField->__toString()
+#16 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(348): require('C:\\Users\\wirvo\\...')
+#17 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\Users\\wirvo\\...', Array)
+#18 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\Users\\wirvo\\...', Array, Object(app\controllers\FeedbackController))
+#19 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('index', Array, Object(app\controllers\FeedbackController))
+#20 C:\Users\wirvo\basic\basic\controllers\FeedbackController.php(22): yii\base\Controller->render('index', Array)
+#21 [internal function]: app\controllers\FeedbackController->actionIndex()
+#22 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#23 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#24 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('index', Array)
+#25 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#26 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#27 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#28 {main}
+
+Next yii\di\NotInstantiableException: Failed to instantiate component or class "message". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php:515
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(391): yii\di\Container->getDependencies('message')
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(176): yii\di\Container->build('message', Array, Array)
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\BaseYii.php(374): yii\di\Container->get('message', Array, Array)
+#3 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\validators\Validator.php(230): yii\BaseYii::createObject(Array)
+#4 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(490): yii\validators\Validator::createValidator('message', Object(app\models\FeedbackForm), Array, Array)
+#5 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(442): yii\base\Model->createValidators()
+#6 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(203): yii\base\Model->getValidators()
+#7 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(854): yii\base\Model->scenarios()
+#8 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(456): yii\base\Model->activeAttributes()
+#9 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(516): yii\base\Model->getActiveValidators('name')
+#10 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(934): yii\base\Model->isAttributeRequired('name')
+#11 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(407): yii\widgets\ActiveField->addAriaAttributes(Array)
+#12 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(209): yii\widgets\ActiveField->textInput()
+#13 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(176): yii\widgets\ActiveField->render()
+#14 C:\Users\wirvo\basic\basic\views\feedback\index.php(7): yii\widgets\ActiveField->__toString()
+#15 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(348): require('C:\\Users\\wirvo\\...')
+#16 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\Users\\wirvo\\...', Array)
+#17 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\Users\\wirvo\\...', Array, Object(app\controllers\FeedbackController))
+#18 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('index', Array, Object(app\controllers\FeedbackController))
+#19 C:\Users\wirvo\basic\basic\controllers\FeedbackController.php(22): yii\base\Controller->render('index', Array)
+#20 [internal function]: app\controllers\FeedbackController->actionIndex()
+#21 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#22 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#23 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('index', Array)
+#24 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#25 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#26 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#27 {main}
+2025-10-30 15:32:25 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '50728'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838345.4787
+    'REQUEST_TIME' => 1761838345
+]
+2025-10-30 15:32:33 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\di\NotInstantiableException] ReflectionException: Class "message" does not exist in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php:513
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(513): ReflectionClass->__construct('message')
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(391): yii\di\Container->getDependencies('message')
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(176): yii\di\Container->build('message', Array, Array)
+#3 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\BaseYii.php(374): yii\di\Container->get('message', Array, Array)
+#4 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\validators\Validator.php(230): yii\BaseYii::createObject(Array)
+#5 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(490): yii\validators\Validator::createValidator('message', Object(app\models\FeedbackForm), Array, Array)
+#6 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(442): yii\base\Model->createValidators()
+#7 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(203): yii\base\Model->getValidators()
+#8 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(854): yii\base\Model->scenarios()
+#9 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(456): yii\base\Model->activeAttributes()
+#10 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(516): yii\base\Model->getActiveValidators('name')
+#11 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(934): yii\base\Model->isAttributeRequired('name')
+#12 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(407): yii\widgets\ActiveField->addAriaAttributes(Array)
+#13 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(209): yii\widgets\ActiveField->textInput()
+#14 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(176): yii\widgets\ActiveField->render()
+#15 C:\Users\wirvo\basic\basic\views\feedback\index.php(7): yii\widgets\ActiveField->__toString()
+#16 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(348): require('C:\\Users\\wirvo\\...')
+#17 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\Users\\wirvo\\...', Array)
+#18 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\Users\\wirvo\\...', Array, Object(app\controllers\FeedbackController))
+#19 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('index', Array, Object(app\controllers\FeedbackController))
+#20 C:\Users\wirvo\basic\basic\controllers\FeedbackController.php(22): yii\base\Controller->render('index', Array)
+#21 [internal function]: app\controllers\FeedbackController->actionIndex()
+#22 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#23 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#24 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('index', Array)
+#25 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#26 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#27 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#28 {main}
+
+Next yii\di\NotInstantiableException: Failed to instantiate component or class "message". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php:515
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(391): yii\di\Container->getDependencies('message')
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\di\Container.php(176): yii\di\Container->build('message', Array, Array)
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\BaseYii.php(374): yii\di\Container->get('message', Array, Array)
+#3 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\validators\Validator.php(230): yii\BaseYii::createObject(Array)
+#4 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(490): yii\validators\Validator::createValidator('message', Object(app\models\FeedbackForm), Array, Array)
+#5 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(442): yii\base\Model->createValidators()
+#6 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(203): yii\base\Model->getValidators()
+#7 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(854): yii\base\Model->scenarios()
+#8 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(456): yii\base\Model->activeAttributes()
+#9 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Model.php(516): yii\base\Model->getActiveValidators('name')
+#10 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(934): yii\base\Model->isAttributeRequired('name')
+#11 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(407): yii\widgets\ActiveField->addAriaAttributes(Array)
+#12 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(209): yii\widgets\ActiveField->textInput()
+#13 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\widgets\ActiveField.php(176): yii\widgets\ActiveField->render()
+#14 C:\Users\wirvo\basic\basic\views\feedback\index.php(7): yii\widgets\ActiveField->__toString()
+#15 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(348): require('C:\\Users\\wirvo\\...')
+#16 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\Users\\wirvo\\...', Array)
+#17 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\Users\\wirvo\\...', Array, Object(app\controllers\FeedbackController))
+#18 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('index', Array, Object(app\controllers\FeedbackController))
+#19 C:\Users\wirvo\basic\basic\controllers\FeedbackController.php(22): yii\base\Controller->render('index', Array)
+#20 [internal function]: app\controllers\FeedbackController->actionIndex()
+#21 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#22 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#23 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('index', Array)
+#24 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('feedback/index', Array)
+#25 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#26 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#27 {main}
+2025-10-30 15:32:33 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '62502'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/feedback'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/feedback'
+    'PHP_SELF' => '/index.php/feedback'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761838353.0104
+    'REQUEST_TIME' => 1761838353
+]
+2025-10-31 10:49:08 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "students/inedx". in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php:564
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('students/inedx', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-31 10:49:08 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '59936'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/students'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/students'
+    'PHP_SELF' => '/index.php/students'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761907748.4682
+    'REQUEST_TIME' => 1761907748
+]
+2025-10-31 10:49:29 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request: student/inedx in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php:155
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('inedx', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('student/inedx', Array)
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#4 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-31 10:49:29 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '57894'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/student'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/student'
+    'PHP_SELF' => '/index.php/student'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761907769.7587
+    'REQUEST_TIME' => 1761907769
+]
+2025-10-31 10:49:51 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\base\ErrorException:2] yii\base\ErrorException: Undefined variable $data in C:\Users\wirvo\basic\basic\views\student\index.php:15
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\views\student\index.php(15): yii\base\ErrorHandler->handleError(2, 'Undefined varia...', 'C:\\Users\\wirvo\\...', 15)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(348): require('C:\\Users\\wirvo\\...')
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\Users\\wirvo\\...', Array)
+#3 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\Users\\wirvo\\...', Array, Object(app\controllers\StudentController))
+#4 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('index', Array, Object(app\controllers\StudentController))
+#5 C:\Users\wirvo\basic\basic\controllers\StudentController.php(13): yii\base\Controller->render('index', Array)
+#6 [internal function]: app\controllers\StudentController->actionIndex()
+#7 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#8 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#9 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('index', Array)
+#10 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('student/index', Array)
+#11 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#12 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#13 {main}
+2025-10-31 10:49:51 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '53595'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/student/index'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/student/index'
+    'PHP_SELF' => '/index.php/student/index'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761907791.2461
+    'REQUEST_TIME' => 1761907791
+]
+2025-10-31 10:54:33 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request: student/inedx in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php:155
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('inedx', Array)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('student/inedx', Array)
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#4 {main}
+
+Next yii\web\NotFoundHttpException: Page not found. in C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php:115
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#2 {main}
+2025-10-31 10:54:33 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '61497'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/student'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/student'
+    'PHP_SELF' => '/index.php/student'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761908073.1654
+    'REQUEST_TIME' => 1761908073
+]
+2025-10-31 10:55:31 [::1][-][80b4b4131600288312d311b4a5bf8661][error][yii\base\ErrorException:2] yii\base\ErrorException: Undefined variable $data in C:\Users\wirvo\basic\basic\views\student\index.php:15
+Stack trace:
+#0 C:\Users\wirvo\basic\basic\views\student\index.php(15): yii\base\ErrorHandler->handleError(2, 'Undefined varia...', 'C:\\Users\\wirvo\\...', 15)
+#1 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(348): require('C:\\Users\\wirvo\\...')
+#2 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(258): yii\base\View->renderPhpFile('C:\\Users\\wirvo\\...', Array)
+#3 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\View.php(157): yii\base\View->renderFile('C:\\Users\\wirvo\\...', Array, Object(app\controllers\StudentController))
+#4 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(413): yii\base\View->render('index', Array, Object(app\controllers\StudentController))
+#5 C:\Users\wirvo\basic\basic\controllers\StudentController.php(13): yii\base\Controller->render('index', Array)
+#6 [internal function]: app\controllers\StudentController->actionIndex()
+#7 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#8 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Controller.php(184): yii\base\InlineAction->runWithParams(Array)
+#9 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Module.php(555): yii\base\Controller->runAction('index', Array)
+#10 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\web\Application.php(103): yii\base\Module->runAction('student/index', Array)
+#11 C:\Users\wirvo\basic\basic\vendor\yiisoft\yii2\base\Application.php(387): yii\web\Application->handleRequest(Object(yii\web\Request))
+#12 C:\Users\wirvo\basic\basic\web\index.php(12): yii\base\Application->run()
+#13 {main}
+2025-10-31 10:55:31 [::1][-][80b4b4131600288312d311b4a5bf8661][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'PHPSESSID' => '80b4b4131600288312d311b4a5bf8661'
+    '_csrf' => '0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"Xpz153v8fy7ju02wioIadeB6p3-8Kzy7\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__captcha/site/captcha' => 'lakeje'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'DOCUMENT_ROOT' => 'C:\\Users\\wirvo\\basic\\basic\\web'
+    'REMOTE_ADDR' => '::1'
+    'REMOTE_PORT' => '65065'
+    'SERVER_SOFTWARE' => 'PHP/8.4.12 (Development Server)'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_PORT' => '8080'
+    'REQUEST_URI' => '/student'
+    'REQUEST_METHOD' => 'GET'
+    'SCRIPT_NAME' => '/index.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\wirvo\\basic\\basic\\web\\index.php'
+    'PATH_INFO' => '/student'
+    'PHP_SELF' => '/index.php/student'
+    'HTTP_HOST' => 'localhost:8080'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-GB,en;q=0.9,ru;q=0.8'
+    'HTTP_COOKIE' => 'PHPSESSID=80b4b4131600288312d311b4a5bf8661; _csrf=0e4ce3688a10ec897804c1f1831867e734c90ad018be9bb16e4c7ec941f42c40a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22Xpz153v8fy7ju02wioIadeB6p3-8Kzy7%22%3B%7D'
+    'REQUEST_TIME_FLOAT' => 1761908131.3076
+    'REQUEST_TIME' => 1761908131
+]
