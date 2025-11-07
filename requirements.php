@@ -42,7 +42,7 @@ if (!isset($frameworkPath) || !is_dir($frameworkPath)) {
     }
     exit(1);
 }
-
+// здесь я тоже была !!!!
 require_once($frameworkPath . '/requirements/YiiRequirementChecker.php');
 $requirementsChecker = new YiiRequirementChecker();
 
